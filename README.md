@@ -2,7 +2,7 @@
 
 👋 Hi, I’m [@KonKogutAgnieszka](https://akonkogut.netlify.app/) :computer: > Website in progress.
 
-**Frontend-focused Fullstack Developer**
+**Fullstack Developer**
 
 I design and build web applications end-to-end — from frontend architecture through API and AI integrations to production.
 
